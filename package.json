@@ -1,0 +1,17 @@
+{
+	"name": "shor-alg",
+	"version": "1.0.0",
+	"description": "Факторизация на цяло число N чрез квантово намиране на период (order-finding), симулирано класически.",
+	"license": "ISC",
+	"author": "Dimitar Nikolov",
+	"type": "module",
+	"main": "shor.ts",
+	"scripts": {
+		"start": "tsx shor.ts"
+	},
+	"devDependencies": {
+		"@types/node": "^25.0.1",
+		"tsx": "^4.21.0",
+		"typescript": "^5.9.3"
+	}
+}

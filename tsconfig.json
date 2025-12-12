@@ -1,0 +1,35 @@
+{
+	"compilerOptions": {
+		/* ===========================
+		 *  Environment
+		 * =========================== */
+		"target": "esnext",
+		"lib": ["esnext"],
+		"types": ["node"],
+
+		/* ===========================
+		 *  Module system
+		 * =========================== */
+		"module": "esnext",
+		"moduleResolution": "bundler",
+
+		/* ===========================
+		 *  Type safety
+		 * =========================== */
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"exactOptionalPropertyTypes": true,
+
+		/* ===========================
+		 *  Runtime compatibility
+		 * =========================== */
+		"isolatedModules": true,
+		"verbatimModuleSyntax": true,
+
+		/* ===========================
+		 *  Output / build
+		 * =========================== */
+		"sourceMap": true,
+		"skipLibCheck": true
+	}
+}
