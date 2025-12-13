@@ -266,7 +266,7 @@ function applyModExpXorOracle(
 	a: bigint,
 	N: bigint,
 	m: number,
-	n: number
+	n: number,
 ): void {
 	const size = state.amp.length;
 	const xMask = (1 << m) - 1;
@@ -385,7 +385,7 @@ function tryFactorFromOrder(N: bigint, a: bigint, r: number): [bigint, bigint] |
 export function shorFactor(
 	N: bigint,
 	maxTries = 25,
-	opts?: { verbose?: boolean }
+	opts?: { verbose?: boolean },
 ): [bigint, bigint] | null {
 	const verbose = opts?.verbose ?? false;
 
@@ -410,19 +410,19 @@ export function shorFactor(
 
 		const r = quantumOrderFindOnce(N, a);
 		if (r == null) {
-			if (verbose) console.log(`  ↳ no period recovered`);
+			if (verbose) console.log(`  > no period recovered`);
 			continue;
 		}
 
-		if (verbose) console.log(`  ↳ recovered r=${r}`);
+		if (verbose) console.log(`  > recovered r=${r}`);
 
 		const factors = tryFactorFromOrder(N, a, r);
 		if (factors) {
-			if (verbose) console.log(`  ↳ success: ${factors[0]} * ${factors[1]}`);
+			if (verbose) console.log(`  > success: ${factors[0]} * ${factors[1]}`);
 			return factors;
 		}
 
-		if (verbose) console.log(`  ↳ r not usable for factoring (try again)`);
+		if (verbose) console.log(`  > r not usable for factoring (try again)`);
 	}
 
 	return null;
