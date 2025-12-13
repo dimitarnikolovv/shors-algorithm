@@ -84,10 +84,10 @@
 * @param nQubits брой кубити
 */
 constructor(nQubits: number) {
-	this.n = nQubits;
-	const size = 1 << nQubits;
-	this.amp = Array.from({ length: size }, () => complex(0, 0));
-	this.amp[0] = complex(1, 0);
+    this.n = nQubits;
+    const size = 1 << nQubits;
+    this.amp = Array.from({ length: size }, () => complex(0, 0));
+    this.amp[0] = complex(1, 0);
 }
 ```
 
@@ -209,3 +209,14 @@ npm start -- 15
 ```bash
 npm start -- 21 --tries 50 --verbose
 ```
+
+### 8.5 Примерен изход
+
+```bash
+[try 1] a=8 (coprime)
+  > no period recovered
+[try 2] a=22 gcd(a,N)=11 -> factors
+N=33 = 11 * 3
+```
+
+![Примерен резултат](result.jpg 'Примерен резултат')
